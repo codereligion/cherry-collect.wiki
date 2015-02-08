@@ -1,4 +1,4 @@
-All methods of ```Collections2``` which return implementations of Collections are "live views". This means any operation on such a view causes the underlying collection to be filtered and/or transformed. The usual fix to this problem is to directly copy the result into a new collection.
+The ```Collections2.filter``` and ```Collections2.transform``` methods return "live views". This means any operation on such a view causes the underlying collection to be filtered and/or transformed. The usual fix to this problem is to directly copy the result into a new collection.
 
 
 ```java
@@ -12,4 +12,6 @@ new ArrayList<String>(Collections2.filter(input, predicate)).size();
 ArrayLists.createFrom(input, predicate).size();
 ```
 
-So in any case where you really do not need a live view you should consider using other ways to filter/transform you collections.
+In any case where you really do not need a live view, you should consider using other ways to filter/transform you collections.
+
+Aside from the above mentioned performance problems caused by the life views, Collections2 really just returns collections, which can be a little inconvenient when you want to use list features. There is no ```Lists.filter``` method and the ```Lists.transform``` method only takes a list as input.
