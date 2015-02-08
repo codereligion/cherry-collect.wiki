@@ -1,3 +1,6 @@
+# FAQ
+
+## Why not using Collections2 instead of this library?
 The ```Collections2.filter``` and ```Collections2.transform``` methods return "live views". This means any operation on such a view causes the underlying collection to be filtered and/or transformed. The usual fix to this problem is to directly copy the result into a new collection.
 
 
