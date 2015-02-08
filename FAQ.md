@@ -17,7 +17,7 @@ ArrayLists.createFrom(input, predicate).size();
 
 In any case where you really do not need a live view, you should consider using other ways to filter/transform you collections.
 
-Aside from the above mentioned performance problems caused by the life views, Collections2 really just returns collections, which can be a little inconvenient when you want to use list features. There is no ```Lists.filter``` method and the ```Lists.transform``` method only takes a list as input.
+Aside from the above mentioned performance problems caused by the life views, ```Collections2``` really just returns collections, which can be a little inconvenient when you want to use list features. There is no ```Lists.filter``` method and the ```Lists.transform``` method only takes a list as input.
 
 ## Why not using ```FluentIterable``` instead of this library?
 ```FluentIterable``` aside from its fluent interface is a major improvement to the initial methods provided by ```Collections2```, ```Lists```, ```Maps``` and ```Iterables```, however there are some problems:
